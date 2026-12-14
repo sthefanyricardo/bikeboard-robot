@@ -1,5 +1,5 @@
 *** Settings ***
-Library    Browser
+Resource          ../browser.resource
 
 *** Keywords ***
 Click Advertise Link
