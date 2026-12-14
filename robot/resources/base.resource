@@ -1,5 +1,5 @@
 *** Settings ***
-Library           Browser
+Resource          ./browser.resource
 Resource          ./actions/ads.resource
 
 *** Variables ***
